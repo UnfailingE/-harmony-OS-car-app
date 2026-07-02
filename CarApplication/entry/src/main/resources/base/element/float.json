@@ -1,0 +1,28 @@
+{
+  "float": [
+    {
+      "name": "page_text_font_size",
+      "value": "50fp"
+    },
+    {
+      "name": "width_item",
+      "value": "20"
+    },
+    {
+      "name": "height_item",
+      "value": "20"
+    },
+    {
+      "name": "width_select",
+      "value": "40"
+    },
+    {
+      "name": "font_size_title",
+      "value": "20"
+    },
+    {
+      "name": "margin_normal",
+      "value": "10"
+    }
+  ]
+}
